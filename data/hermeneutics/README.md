@@ -7,5 +7,5 @@
 | Answers | 18 |
 | Questions | 20 |
 | Gold Badges | 1 |
-| Silver Badges | 20 |
+| Silver Badges | 21 |
 | Bronze Badges | 37 |
