@@ -8,4 +8,4 @@
 | Questions | 20 |
 | Gold Badges | 2 |
 | Silver Badges | 21 |
-| Bronze Badges | 37 |
+| Bronze Badges | 38 |
